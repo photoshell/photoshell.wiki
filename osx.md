@@ -27,3 +27,6 @@ export GDK_PIXBUF_MODULEDIR="/usr/local/lib/gdk-pixbuf-2.0/2.10.0/loaders"
 [xq]: https://xquartz.macosforge.org
 [gtk+]: http://www.gtk.org/download/macos.php
 [pygi]: https://wiki.gnome.org/action/show/Projects/PyGObject
+
+
+... More to come.
