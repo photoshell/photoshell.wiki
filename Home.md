@@ -1,3 +1,3 @@
 ## Installation and setup
 
-  - [OS X](install/osx)
+  - [OS X](osx)
