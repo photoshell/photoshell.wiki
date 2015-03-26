@@ -17,9 +17,11 @@ import sys
 echo(sys.path)
 ```
 
-If you get something complaining about Pixbuf, try:
+If you get something complaining about Pixbuf, try setting the environment variable:
 
-    export GDK_PIXBUF_MODULEDIR="/usr/local/lib/gdk-pixbuf-2.0/2.10.0/loaders"
+```sh
+export GDK_PIXBUF_MODULEDIR="/usr/local/lib/gdk-pixbuf-2.0/2.10.0/loaders"
+```
 
 [homebrew]: http://brew.sh/
 [xq]: https://xquartz.macosforge.org
