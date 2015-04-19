@@ -1,6 +1,6 @@
 As part of the search-centric UI proposal, I'd like to come up with a system of "verbs" and "selectors". Selectors may be chained (via the usual conjunctions), and executed to return a selection containing all matching photos. Verbs can be used to perform some action against the resulting selector.
 
-Note that this isn't really a syntax proposal; interanlly we want to design the methods that do these actions to take selector/selection objects (which are possibly the same thing, one's just been executed already?) anyways, so the syntax could just be "give them access to a Python REPL and let them call internal functions" or it could be designing our own simple query language. This is more about the idea of the thing rather than the specific syntax. I'm using a simple made-up syntax here just for the sake of having an easy way to lay things out.
+Note that this isn't really a syntax proposal; internally we want to design the methods that do these actions to take selector/selection objects (which are possibly the same thing, one's just been executed already?) anyways, so the syntax could just be "give them access to a Python REPL and let them call internal functions" or it could be designing our own simple query language. This is more about the idea of the thing rather than the specific syntax. I'm using a simple made-up syntax here just for the sake of having an easy way to lay things out.
 
 ## Selecting vs. Searching
 
