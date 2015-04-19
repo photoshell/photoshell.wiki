@@ -16,7 +16,7 @@ Alternatively: Maybe we don't have any concept of "highlighting" a few photos. M
 - `REMOVE [selection]` — Removes the given selection from the library
 - `EDIT [selection]` — Opens the editor in the UI (or creates some sort of batch edit object in the CLI)
 - `VIEW [selection]` — Opens the viewer in the UI. If a single photo is selected, make it full, otherwise, show the grid (scaled to some reasonable default)
-- `[DEBUG][i149] [selection]` — Dump debug information related to the current photos
+- [`DEBUG [selection]`][i149] — Dump debug information related to the current photos
 
 We could also have some UI / context specific verbs that don't do anything in the CLI:
 
